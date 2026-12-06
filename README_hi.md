@@ -7,7 +7,7 @@
 **बहु-एजेंट LLM समन्वय के प्रयोगों के लिए एक छोटा Python टूलकिट।** इसमें समानांतर खंड-प्रसंस्करण, बॉस/वर्कर कार्यप्रवाह, SQLite-आधारित स्टिग्मर्जी, बहुमत मतदान और विशेषज्ञ रूटिंग के उदाहरण शामिल हैं।
 
 <p>
-  <a href="https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml"><img src="https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI की स्थिति"></a>
+  <a href="https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml"><img src="https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI की स्थिति"></a>
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python 3.10+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT लाइसेंस"></a>
 </p>
@@ -17,7 +17,7 @@
 ## इंस्टॉल करें
 
 ```bash
-git clone https://github.com/ellmos-ai/swarm_ai.git
+git clone https://github.com/open201miles/swarm_ai.git
 cd swarm_ai
 python -m venv .venv
 ```
@@ -65,15 +65,15 @@ swarm-consensus --question "What is the capital of Australia?" --agents 3 --max-
 
 संस्करण `0.1.3` की घोषणा `pyproject.toml` में है; केवल यह मेटाडेटा पैकेज रिलीज़ होने का संकेत नहीं देता। इस रिपॉज़िटरी का स्रोत [MIT](LICENSE) लाइसेंस के तहत है। [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) कुछ घोषित निर्भरताओं की सूची देता है; यह पारगामी निर्भरता-जाँच या व्यावसायिक उपयोग की सार्वभौमिक मंज़ूरी नहीं है।
 
-कमज़ोरियों की सूचना [GitHub Security Advisories](https://github.com/ellmos-ai/swarm_ai/security/advisories/new) के माध्यम से निजी रूप से दें; इस रिपॉज़िटरी के लिए निजी कमज़ोरी-रिपोर्टिंग सक्षम है, और रिपोर्ट में क्या शामिल करें यह [`SECURITY.md`](SECURITY.md) में बताया गया है। परियोजना प्रतिक्रिया-समय SLA प्रकाशित नहीं करती। CI की मौजूदा स्थिति के लिए लाइव [GitHub Actions वर्कफ़्लो](https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml) देखें।
+कमज़ोरियों की सूचना [GitHub Security Advisories](https://github.com/open201miles/swarm_ai/security/advisories/new) के माध्यम से निजी रूप से दें; इस रिपॉज़िटरी के लिए निजी कमज़ोरी-रिपोर्टिंग सक्षम है, और रिपोर्ट में क्या शामिल करें यह [`SECURITY.md`](SECURITY.md) में बताया गया है। परियोजना प्रतिक्रिया-समय SLA प्रकाशित नहीं करती। CI की मौजूदा स्थिति के लिए लाइव [GitHub Actions वर्कफ़्लो](https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml) देखें।
 
 जर्मन परिचय के लिए [`README_de.md`](README_de.md), स्पैनिश परिचय के लिए [`README_es.md`](README_es.md), और तारीख़वार परियोजना इतिहास के लिए [`CHANGELOG.md`](CHANGELOG.md) देखें।
 
 ## संबंधित परियोजनाएँ
 
-- [COMA](https://github.com/ellmos-ai/coma) — Swarm में `providers` एक्स्ट्रा इंस्टॉल होने पर इस्तेमाल होने वाला वैकल्पिक Spawner/adapter प्रोवाइडर ब्रिज।
-- [MarbleRun](https://github.com/ellmos-ai/marblerun) — बहु-एजेंट श्रृंखलाएँ कॉन्फ़िगर करने के लिए अलग टूलकिट।
-- [clutch](https://github.com/ellmos-ai/clutch) — वह `routing.default` क्षमता देता है जिसे यह मॉड्यूल `ellmos-module.v2.json` में वैकल्पिक बताता है।
-- [lock-master](https://github.com/ellmos-ai/lock-master) — पूरा फ़ाइल-लॉक सिस्टम (दायरे और समाप्ति वाले एक्सक्लूसिव और टीम लॉक); यहाँ `tools/team_lock.py` केवल उन प्रक्रियाओं के लिए छोटा सहयोगी क्लेम प्रोटोकॉल है जो इसका पालन करती हैं।
-- [ellmos-scheduler](https://github.com/ellmos-ai/ellmos-scheduler) — लीज़ और रन-रसीदों के साथ cron और अंतराल वाले जॉब चलाता है; इससे swarm रन तय समय पर शुरू किए जा सकते हैं।
-- [compare-race](https://github.com/ellmos-ai/compare-race) — एक प्रॉम्प्ट कई मॉडलों को भेजता है और एक मॉडल से उत्तरों का मूल्यांकन कराता है — यह गुणात्मक तुलना है, जबकि `swarm-consensus` समान उत्तर गिनता है।
+- [COMA](https://github.com/open201miles/coma) — Swarm में `providers` एक्स्ट्रा इंस्टॉल होने पर इस्तेमाल होने वाला वैकल्पिक Spawner/adapter प्रोवाइडर ब्रिज।
+- [MarbleRun](https://github.com/open201miles/marblerun) — बहु-एजेंट श्रृंखलाएँ कॉन्फ़िगर करने के लिए अलग टूलकिट।
+- [clutch](https://github.com/open201miles/clutch) — वह `routing.default` क्षमता देता है जिसे यह मॉड्यूल `ellmos-module.v2.json` में वैकल्पिक बताता है।
+- [lock-master](https://github.com/open201miles/lock-master) — पूरा फ़ाइल-लॉक सिस्टम (दायरे और समाप्ति वाले एक्सक्लूसिव और टीम लॉक); यहाँ `tools/team_lock.py` केवल उन प्रक्रियाओं के लिए छोटा सहयोगी क्लेम प्रोटोकॉल है जो इसका पालन करती हैं।
+- [ellmos-scheduler](https://github.com/open201miles/201miles-scheduler) — लीज़ और रन-रसीदों के साथ cron और अंतराल वाले जॉब चलाता है; इससे swarm रन तय समय पर शुरू किए जा सकते हैं।
+- [compare-race](https://github.com/open201miles/compare-race) — एक प्रॉम्प्ट कई मॉडलों को भेजता है और एक मॉडल से उत्तरों का मूल्यांकन कराता है — यह गुणात्मक तुलना है, जबकि `swarm-consensus` समान उत्तर गिनता है।

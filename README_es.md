@@ -7,7 +7,7 @@
 **Un pequeño conjunto de herramientas de Python para experimentar con la coordinación multiagente con LLM.** Incluye ejemplos de procesamiento paralelo de fragmentos, flujos de trabajo jefe/trabajador, estigmergia con SQLite, votación por mayoría y enrutamiento a especialistas.
 
 <p>
-  <a href="https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml"><img src="https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml/badge.svg?branch=master" alt="Estado de CI"></a>
+  <a href="https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml"><img src="https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml/badge.svg?branch=master" alt="Estado de CI"></a>
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python 3.10+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="Licencia MIT"></a>
 </p>
@@ -17,7 +17,7 @@ El estado de coordinación se almacena localmente. Las llamadas a Anthropic, Cla
 ## Instalación
 
 ```bash
-git clone https://github.com/ellmos-ai/swarm_ai.git
+git clone https://github.com/open201miles/swarm_ai.git
 cd swarm_ai
 python -m venv .venv
 ```
@@ -65,15 +65,15 @@ Encontrarás más detalles de implementación en [Arquitectura y coordinación](
 
 `pyproject.toml` declara la versión `0.1.3`; esos metadatos por sí solos no implican que se haya publicado un paquete. El código fuente de este repositorio está bajo la [licencia MIT](LICENSE). [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) enumera algunas dependencias declaradas; no es una auditoría de dependencias transitivas ni una determinación general sobre el uso comercial.
 
-Informa de vulnerabilidades mediante [GitHub Security Advisories](https://github.com/ellmos-ai/swarm_ai/security/advisories/new); la notificación privada de vulnerabilidades está activada en este repositorio y [`SECURITY.md`](SECURITY.md) indica qué incluir. El proyecto no publica un SLA de tiempo de respuesta. Consulta el [flujo de trabajo de GitHub Actions](https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml) en vivo para ver el estado actual de CI.
+Informa de vulnerabilidades mediante [GitHub Security Advisories](https://github.com/open201miles/swarm_ai/security/advisories/new); la notificación privada de vulnerabilidades está activada en este repositorio y [`SECURITY.md`](SECURITY.md) indica qué incluir. El proyecto no publica un SLA de tiempo de respuesta. Consulta el [flujo de trabajo de GitHub Actions](https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml) en vivo para ver el estado actual de CI.
 
 Consulta [`README_de.md`](README_de.md) para la descripción general en alemán, [`README.md`](README.md) para la versión en inglés y [`CHANGELOG.md`](CHANGELOG.md) para el historial fechado del proyecto.
 
 ## Proyectos relacionados
 
-- [COMA](https://github.com/ellmos-ai/coma) — un puente opcional de proveedor Spawner/adaptador que Swarm usa cuando está instalado el extra `providers`.
-- [MarbleRun](https://github.com/ellmos-ai/marblerun) — un conjunto de herramientas independiente para configurar cadenas multiagente.
-- [clutch](https://github.com/ellmos-ai/clutch) — proporciona la capacidad `routing.default` que este módulo declara como opcional en `ellmos-module.v2.json`.
-- [lock-master](https://github.com/ellmos-ai/lock-master) — el sistema completo de bloqueos de archivos (bloqueos exclusivos y de equipo con alcance y caducidad); aquí `tools/team_lock.py` es solo un pequeño protocolo cooperativo de reclamación para procesos que lo respetan.
-- [ellmos-scheduler](https://github.com/ellmos-ai/ellmos-scheduler) — ejecuta tareas cron y por intervalo con leases y comprobantes de ejecución; sirve para lanzar ejecuciones del enjambre de forma programada.
-- [compare-race](https://github.com/ellmos-ai/compare-race) — envía un prompt a varios modelos y deja que un modelo evalúe las respuestas: una comparación cualitativa, mientras que `swarm-consensus` cuenta respuestas idénticas.
+- [COMA](https://github.com/open201miles/coma) — un puente opcional de proveedor Spawner/adaptador que Swarm usa cuando está instalado el extra `providers`.
+- [MarbleRun](https://github.com/open201miles/marblerun) — un conjunto de herramientas independiente para configurar cadenas multiagente.
+- [clutch](https://github.com/open201miles/clutch) — proporciona la capacidad `routing.default` que este módulo declara como opcional en `ellmos-module.v2.json`.
+- [lock-master](https://github.com/open201miles/lock-master) — el sistema completo de bloqueos de archivos (bloqueos exclusivos y de equipo con alcance y caducidad); aquí `tools/team_lock.py` es solo un pequeño protocolo cooperativo de reclamación para procesos que lo respetan.
+- [ellmos-scheduler](https://github.com/open201miles/201miles-scheduler) — ejecuta tareas cron y por intervalo con leases y comprobantes de ejecución; sirve para lanzar ejecuciones del enjambre de forma programada.
+- [compare-race](https://github.com/open201miles/compare-race) — envía un prompt a varios modelos y deja que un modelo evalúe las respuestas: una comparación cualitativa, mientras que `swarm-consensus` cuenta respuestas idénticas.

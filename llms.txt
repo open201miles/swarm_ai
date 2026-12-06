@@ -1,6 +1,6 @@
 # swarm-ai — information for language models and tooling
 
-Canonical repository: https://github.com/ellmos-ai/swarm_ai
+Canonical repository: https://github.com/open201miles/swarm_ai
 
 `pyproject.toml` declares source version `0.1.3`. This declaration does not itself mean that a package has been published.
 
@@ -42,9 +42,9 @@ CI configuration covers Ubuntu, Windows, and macOS with Python 3.10–3.13. Cons
 
 ## Related projects
 
-- [COMA](https://github.com/ellmos-ai/coma): optional Spawner/adapter provider bridge used by Swarm when the `providers` extra is installed.
-- [MarbleRun](https://github.com/ellmos-ai/marblerun): separate toolkit for configuring multi-agent chains.
-- [clutch](https://github.com/ellmos-ai/clutch): provides the `routing.default` capability that this module lists as optional in `ellmos-module.v2.json`; swarm-ai does not call it directly.
-- [lock-master](https://github.com/ellmos-ai/lock-master): the full file-lock system (exclusive and team locks with scopes and expiry); `tools/team_lock.py` here is a small cooperative claim protocol for processes that follow it.
-- [ellmos-scheduler](https://github.com/ellmos-ai/ellmos-scheduler): runs cron and interval jobs with leases and run receipts; use it to start swarm jobs on a schedule.
-- [compare-race](https://github.com/ellmos-ai/compare-race): sends one prompt to several models and lets a model judge the answers — qualitative comparison, where `swarm-consensus` counts identical answers.
+- [COMA](https://github.com/open201miles/coma): optional Spawner/adapter provider bridge used by Swarm when the `providers` extra is installed.
+- [MarbleRun](https://github.com/open201miles/marblerun): separate toolkit for configuring multi-agent chains.
+- [clutch](https://github.com/open201miles/clutch): provides the `routing.default` capability that this module lists as optional in `ellmos-module.v2.json`; swarm-ai does not call it directly.
+- [lock-master](https://github.com/open201miles/lock-master): the full file-lock system (exclusive and team locks with scopes and expiry); `tools/team_lock.py` here is a small cooperative claim protocol for processes that follow it.
+- [ellmos-scheduler](https://github.com/open201miles/201miles-scheduler): runs cron and interval jobs with leases and run receipts; use it to start swarm jobs on a schedule.
+- [compare-race](https://github.com/open201miles/compare-race): sends one prompt to several models and lets a model judge the answers — qualitative comparison, where `swarm-consensus` counts identical answers.

@@ -7,7 +7,7 @@
 **複数のLLMエージェントによる協調を試すための小さなPythonツールキットです。** 並列チャンク処理、ボス／ワーカー方式のワークフロー、SQLiteを使ったスティグマジー、多数決、専門エージェントへの振り分けの例を含みます。
 
 <p>
-  <a href="https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml"><img src="https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml/badge.svg?branch=master" alt="CIの状態"></a>
+  <a href="https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml"><img src="https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml/badge.svg?branch=master" alt="CIの状態"></a>
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python 3.10+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MITライセンス"></a>
 </p>
@@ -17,7 +17,7 @@
 ## インストール
 
 ```bash
-git clone https://github.com/ellmos-ai/swarm_ai.git
+git clone https://github.com/open201miles/swarm_ai.git
 cd swarm_ai
 python -m venv .venv
 ```
@@ -65,15 +65,15 @@ swarm-consensus --question "What is the capital of Australia?" --agents 3 --max-
 
 バージョン`0.1.3`は`pyproject.toml`で宣言されていますが、そのメタデータだけではパッケージの公開を意味しません。このリポジトリのソースコードは[MITライセンス](LICENSE)で提供されています。[`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)には一部の宣言済み依存関係が記載されていますが、推移的依存関係の監査ではなく、商用利用を一律に判断するものでもありません。
 
-脆弱性は[GitHub Security Advisories](https://github.com/ellmos-ai/swarm_ai/security/advisories/new)から非公開で報告してください（このリポジトリでは非公開の脆弱性報告が有効です）。報告に含める内容は[`SECURITY.md`](SECURITY.md)に記載しています。プロジェクトは応答時間のSLAを公表していません。現在のCI状況は[GitHub Actionsのワークフロー](https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml)で確認してください。
+脆弱性は[GitHub Security Advisories](https://github.com/open201miles/swarm_ai/security/advisories/new)から非公開で報告してください（このリポジトリでは非公開の脆弱性報告が有効です）。報告に含める内容は[`SECURITY.md`](SECURITY.md)に記載しています。プロジェクトは応答時間のSLAを公表していません。現在のCI状況は[GitHub Actionsのワークフロー](https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml)で確認してください。
 
 ドイツ語の概要は[`README_de.md`](README_de.md)、スペイン語の概要は[`README_es.md`](README_es.md)をご覧ください。日付順のプロジェクト履歴は[`CHANGELOG.md`](CHANGELOG.md)にあります。
 
 ## 関連プロジェクト
 
-- [COMA](https://github.com/ellmos-ai/coma) — 任意で使えるSpawner／adapterプロバイダーブリッジです。`providers`追加機能をインストールすると、Swarmから利用できます。
-- [MarbleRun](https://github.com/ellmos-ai/marblerun) — 複数エージェントのチェーンを設定するための別個のツールキットです。
-- [clutch](https://github.com/ellmos-ai/clutch) — このモジュールが`ellmos-module.v2.json`で任意として挙げている`routing.default`機能を提供します。
-- [lock-master](https://github.com/ellmos-ai/lock-master) — スコープと有効期限を備えた排他ロックとチームロックの本格的なファイルロックシステムです。ここの`tools/team_lock.py`はこれに従うプロセス同士のための小さな協調型クレームプロトコルにすぎません。
-- [ellmos-scheduler](https://github.com/ellmos-ai/ellmos-scheduler) — リースと実行記録を伴うcronジョブと間隔ジョブを実行します。Swarmの実行をスケジュールで起動するのに使えます。
-- [compare-race](https://github.com/ellmos-ai/compare-race) — 1つのプロンプトを複数のモデルに送り、モデルに回答を評価させます。`swarm-consensus`が同一の回答を数えるのに対し、こちらは質的な比較です。
+- [COMA](https://github.com/open201miles/coma) — 任意で使えるSpawner／adapterプロバイダーブリッジです。`providers`追加機能をインストールすると、Swarmから利用できます。
+- [MarbleRun](https://github.com/open201miles/marblerun) — 複数エージェントのチェーンを設定するための別個のツールキットです。
+- [clutch](https://github.com/open201miles/clutch) — このモジュールが`ellmos-module.v2.json`で任意として挙げている`routing.default`機能を提供します。
+- [lock-master](https://github.com/open201miles/lock-master) — スコープと有効期限を備えた排他ロックとチームロックの本格的なファイルロックシステムです。ここの`tools/team_lock.py`はこれに従うプロセス同士のための小さな協調型クレームプロトコルにすぎません。
+- [ellmos-scheduler](https://github.com/open201miles/201miles-scheduler) — リースと実行記録を伴うcronジョブと間隔ジョブを実行します。Swarmの実行をスケジュールで起動するのに使えます。
+- [compare-race](https://github.com/open201miles/compare-race) — 1つのプロンプトを複数のモデルに送り、モデルに回答を評価させます。`swarm-consensus`が同一の回答を数えるのに対し、こちらは質的な比較です。

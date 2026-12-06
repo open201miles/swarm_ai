@@ -120,7 +120,7 @@ def test_security_reporting_uses_only_the_enabled_advisory_channel():
     """
     import re
 
-    advisory = "https://github.com/ellmos-ai/swarm_ai/security/advisories/new"
+    advisory = "https://github.com/open201miles/swarm_ai/security/advisories/new"
     security = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
     assert security.count(advisory) == 2  # English and German section
     listed = re.findall(r"`[^`\s]+@[^`\s]+\.[a-z]{2,}`", security)

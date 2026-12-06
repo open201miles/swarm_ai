@@ -258,7 +258,7 @@ class AgentRunner:
         except ImportError as error:
             raise RuntimeError(
                 "This backend requires COMA. Install swarm-ai with the "
-                "'providers' extra or install https://github.com/ellmos-ai/coma."
+                "'providers' extra or install https://github.com/open201miles/coma."
             ) from error
 
         adapter_options = {"timeout": timeout, "cwd": cwd}
