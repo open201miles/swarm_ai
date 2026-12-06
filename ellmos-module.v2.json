@@ -50,7 +50,7 @@
   "source_of_truth": {
     "type": "git-repository",
     "path": ".",
-    "repository": "https://github.com/ellmos-ai/swarm_ai"
+    "repository": "https://github.com/open201miles/swarm_ai"
   },
   "adapters": []
 }

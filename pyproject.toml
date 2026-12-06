@@ -45,19 +45,19 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-providers = ["coma @ git+https://github.com/ellmos-ai/coma.git"]
+providers = ["coma @ git+https://github.com/open201miles/coma.git"]
 
 [project.urls]
-Homepage = "https://github.com/ellmos-ai/swarm_ai"
-Documentation = "https://github.com/ellmos-ai/swarm_ai#readme"
-Repository = "https://github.com/ellmos-ai/swarm_ai"
-"Bug Tracker" = "https://github.com/ellmos-ai/swarm_ai/issues"
-Changelog = "https://github.com/ellmos-ai/swarm_ai/blob/master/CHANGELOG.md"
-Security = "https://github.com/ellmos-ai/swarm_ai/blob/master/SECURITY.md"
+Homepage = "https://github.com/open201miles/swarm_ai"
+Documentation = "https://github.com/open201miles/swarm_ai#readme"
+Repository = "https://github.com/open201miles/swarm_ai"
+"Bug Tracker" = "https://github.com/open201miles/swarm_ai/issues"
+Changelog = "https://github.com/open201miles/swarm_ai/blob/master/CHANGELOG.md"
+Security = "https://github.com/open201miles/swarm_ai/blob/master/SECURITY.md"
 "Parent Organization" = "https://github.com/ellmos-ai"
 "Umbrella Ecosystem" = "https://github.com/open-bricks"
-"Third-Party Licenses" = "https://github.com/ellmos-ai/swarm_ai/blob/master/THIRD_PARTY_LICENSES.md"
-"LLM Ready" = "https://github.com/ellmos-ai/swarm_ai/blob/master/llms.txt"
+"Third-Party Licenses" = "https://github.com/open201miles/swarm_ai/blob/master/THIRD_PARTY_LICENSES.md"
+"LLM Ready" = "https://github.com/open201miles/swarm_ai/blob/master/llms.txt"
 
 [project.scripts]
 swarm-consensus = "tools.consensus_swarm:main"

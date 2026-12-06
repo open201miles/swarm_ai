@@ -10,7 +10,7 @@ This page records selected dependencies declared directly by this project. It is
 |---|---|---|
 | `anthropic` | Required Python dependency in `pyproject.toml` and `requirements.txt` | [anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) |
 | Python standard library | Used by the application, including `sqlite3`, `pathlib`, `json`, `subprocess`, and `argparse` | [Python](https://www.python.org/) |
-| `coma` | Optional `providers` extra; installed from the source repository below | [ellmos-ai/coma](https://github.com/ellmos-ai/coma) |
+| `coma` | Optional `providers` extra; installed from the source repository below | [open201miles/coma](https://github.com/open201miles/coma) |
 
 ## Development and CI tools
 

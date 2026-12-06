@@ -45,7 +45,7 @@ jobs:
         run: python -m pip install pytest ruff
 
       - name: Install optional COMA provider
-        run: python -m pip install "coma @ git+https://github.com/ellmos-ai/coma.git"
+        run: python -m pip install "coma @ git+https://github.com/open201miles/coma.git"
 
       - name: Lint core and tests
         run: python -m ruff check tools tests

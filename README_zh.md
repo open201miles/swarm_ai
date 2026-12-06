@@ -7,7 +7,7 @@
 **一个用于试验多智能体 LLM 协作的小型 Python 工具包。**其中包含并行分块处理、主管/工作者工作流、由 SQLite 支持的痕迹协作、多数投票和专家路由示例。
 
 <p>
-  <a href="https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml"><img src="https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI 状态"></a>
+  <a href="https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml"><img src="https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI 状态"></a>
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python 3.10+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT 许可证"></a>
 </p>
@@ -17,7 +17,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/ellmos-ai/swarm_ai.git
+git clone https://github.com/open201miles/swarm_ai.git
 cd swarm_ai
 python -m venv .venv
 ```
@@ -65,15 +65,15 @@ swarm-consensus --question "What is the capital of Australia?" --agents 3 --max-
 
 `pyproject.toml` 中声明的版本为 `0.1.3`；仅有这项元数据并不意味着该软件包已发布。本仓库的源代码采用 [MIT](LICENSE) 许可。[`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) 列出部分已声明依赖项；它不构成传递依赖审计，也不构成对商业用途的一概认定。
 
-请通过 [GitHub Security Advisories](https://github.com/ellmos-ai/swarm_ai/security/advisories/new) 私下报告漏洞（本仓库已启用私密漏洞报告）；报告应包含的内容见 [`SECURITY.md`](SECURITY.md)。该项目没有公布响应时间 SLA。请查看实时的 [GitHub Actions 工作流](https://github.com/ellmos-ai/swarm_ai/actions/workflows/ci.yml) 了解当前 CI 状态。
+请通过 [GitHub Security Advisories](https://github.com/open201miles/swarm_ai/security/advisories/new) 私下报告漏洞（本仓库已启用私密漏洞报告）；报告应包含的内容见 [`SECURITY.md`](SECURITY.md)。该项目没有公布响应时间 SLA。请查看实时的 [GitHub Actions 工作流](https://github.com/open201miles/swarm_ai/actions/workflows/ci.yml) 了解当前 CI 状态。
 
 参阅 [`README_de.md`](README_de.md) 查看德语概览，参阅 [`README_es.md`](README_es.md) 查看西班牙语概览；项目的历史变更记录见 [`CHANGELOG.md`](CHANGELOG.md)。
 
 ## 相关项目
 
-- [COMA](https://github.com/ellmos-ai/coma) — 一个可选的 Spawner/adapter 提供方桥接层；安装 `providers` 扩展后，Swarm 会使用它。
-- [MarbleRun](https://github.com/ellmos-ai/marblerun) — 一个用于配置多智能体链的独立工具包。
-- [clutch](https://github.com/ellmos-ai/clutch) — 提供本模块在 `ellmos-module.v2.json` 中列为可选的 `routing.default` 能力。
-- [lock-master](https://github.com/ellmos-ai/lock-master) — 完整的文件锁系统（带作用域和过期时间的独占锁与团队锁）；本仓库的 `tools/team_lock.py` 只是供遵守它的进程使用的小型协作式认领协议。
-- [ellmos-scheduler](https://github.com/ellmos-ai/ellmos-scheduler) — 以租约和运行凭据执行 cron 与间隔任务，可用于按计划启动 Swarm 运行。
-- [compare-race](https://github.com/ellmos-ai/compare-race) — 把同一提示发送给多个模型，并由一个模型评判答案——这是定性比较，而 `swarm-consensus` 统计的是相同答案。
+- [COMA](https://github.com/open201miles/coma) — 一个可选的 Spawner/adapter 提供方桥接层；安装 `providers` 扩展后，Swarm 会使用它。
+- [MarbleRun](https://github.com/open201miles/marblerun) — 一个用于配置多智能体链的独立工具包。
+- [clutch](https://github.com/open201miles/clutch) — 提供本模块在 `ellmos-module.v2.json` 中列为可选的 `routing.default` 能力。
+- [lock-master](https://github.com/open201miles/lock-master) — 完整的文件锁系统（带作用域和过期时间的独占锁与团队锁）；本仓库的 `tools/team_lock.py` 只是供遵守它的进程使用的小型协作式认领协议。
+- [ellmos-scheduler](https://github.com/open201miles/201miles-scheduler) — 以租约和运行凭据执行 cron 与间隔任务，可用于按计划启动 Swarm 运行。
+- [compare-race](https://github.com/open201miles/compare-race) — 把同一提示发送给多个模型，并由一个模型评判答案——这是定性比较，而 `swarm-consensus` 统计的是相同答案。
